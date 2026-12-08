@@ -14,7 +14,7 @@ Parameters:
 
   S3GHUser:
     Type: String
-    Default: "Crysple"
+    Default: "zejund"
 
   LFGHRepo:
     Type: String
@@ -30,7 +30,7 @@ Parameters:
 
   LFGHUser:
     Type: String
-    Default: "Crysple"
+    Default: "zejund"
 
 Resources:
   AdminRole:
